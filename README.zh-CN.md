@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://loops-website.xlsama.workers.dev/zh/"><strong>官网</strong></a>
   ·
-  <a href="https://github.com/xlsama/loops/releases/latest">下载</a>
+  <a href="https://loops-website.xlsama.workers.dev/download">下载</a>
   ·
   <a href="https://github.com/xlsama/loops/issues">问题反馈</a>
   ·
@@ -110,7 +110,7 @@ CLI（`loops`）是唯一的入口，所有命令非交互，stdout 输出一行
 
 ### 下载安装
 
-1. 从 [Releases](https://github.com/xlsama/loops/releases/latest) 下载 `Loops.zip`，解压后把 `Loops.app` 拖进「应用程序」并打开一次。
+1. [下载 Loops](https://loops-website.xlsama.workers.dev/download)，打开 dmg，把 `Loops.app` 拖进「应用程序」并打开一次。
 2. 把内置的 CLI 和 skill 链接出来：
 
    ```bash

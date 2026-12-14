@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://loops-website.xlsama.workers.dev"><strong>Website</strong></a>
   ·
-  <a href="https://github.com/xlsama/loops/releases/latest">Download</a>
+  <a href="https://loops-website.xlsama.workers.dev/download">Download</a>
   ·
   <a href="https://github.com/xlsama/loops/issues">Issues</a>
   ·
@@ -52,7 +52,7 @@ Your response is the signal. Confirm, reject, reply, or ignore. Reply "keep it s
 
 Requires macOS 26 and a logged-in Claude Code CLI (`claude`).
 
-1. Download `Loops.zip` from [Releases](https://github.com/xlsama/loops/releases/latest), drag `Loops.app` into Applications and open it once.
+1. [Download Loops](https://loops-website.xlsama.workers.dev/download), open the dmg, drag `Loops.app` into Applications and open it once.
 2. Link the bundled CLI and skill:
 
    ```bash
